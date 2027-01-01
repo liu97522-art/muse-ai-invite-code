@@ -4,10 +4,13 @@ Looking for a Muse invite code or referral code? You can use mine:
 
 ## `7DIQXN`
 
-> **Disclosure:** This is my personal referral code. If you redeem it, we may
-> both receive usage credit under Muse's current offer terms. Check the
-> redemption screen for the exact amount and conditions before confirming —
-> amounts can vary by account and over time.
+> **Both sides get 1 billion Muse tokens** when you redeem within 48 hours
+> of joining. Remaining uses: **3** (as of 2027-01-01, per my invite screen;
+> first come, first served).
+>
+> **Disclosure:** This is my personal referral code, so I receive the same
+> reward when you redeem it. Check the redemption screen for the exact
+> terms before confirming.
 
 ## How to redeem (within 48 hours of joining)
 
@@ -60,9 +63,10 @@ Muse 是 Meta 的个人 AI agent。和普通聊天机器人不同，它有自己
 - 网页 [muse.ai](https://muse.ai)：Settings > General > Usage >
   Redeem invite code，输入 `7DIQXN`
 
-> 说明：这是我的个人邀请码。兑换后双方可能都会获得额度，具体金额和条件
-> 以你兑换页面显示的条款为准。只打开邀请链接不等于兑换成功，需要在上面
-> 的表单里输入邀请码并确认。
+> 双方各得 **10 亿 Muse 词元**，剩余 **3 次**（2027-01-01 邀请页显示，
+> 先到先得）。说明：这是我的个人邀请码，你兑换成功时我也会获得同样的
+> 奖励；具体条款以你兑换页面显示为准。只打开邀请链接不等于兑换成功，
+> 需要在上面的表单里输入邀请码并确认。
 
 **上手建议：**
 
